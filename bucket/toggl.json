@@ -1,13 +1,13 @@
 {
-    "version": "1.14.3",
+    "version": "1.41.5",
     "description": "Toggl desktop app for Windows",
     "homepage": "https://docs.toggl.com/toggl-2-0-desktop-app",
     "license": {
         "identifier": "Proprietary"
     },
     "##": "The NSIS setup contains an app-64.7z bundle; unpack it into Scoop's managed directory.",
-    "url": "https://toggl.com/toggl/desktop/downloads/Toggl-Setup-1.14.3.exe#/dl.7z",
-    "hash": "babc610cbdd609f9e5de505cc517474e59d90899f2fb1c4c92006762ed3cb686",
+    "url": "https://toggl.com/toggl/desktop/downloads/Toggl-Setup-1.41.5.exe#/dl.7z",
+    "hash": "07c46dbb6cfd42ca4ea60a22f7795050c5adb8e60c4c13591f68ad44519b4958",
     "pre_install": [
         "Expand-7zipArchive \"$dir\\`$PLUGINSDIR\\app-64.7z\" \"$dir\"",
         "if (!(Test-Path -LiteralPath (Join-Path $dir 'Toggl 2.0.exe'))) { throw 'Toggl 2.0.exe was not found after extraction.' }",
