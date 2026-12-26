@@ -1,12 +1,12 @@
 {
-    "version": "1.6.1710",
+    "version": "1.6.1959",
     "description": "AI voice-to-text dictation app for Windows",
     "homepage": "https://wisprflow.ai/",
     "license": "Proprietary",
     "architecture": {
         "64bit": {
-            "url": "https://dl.wisprflow.com/wispr-flow/win32/x64/Wispr%20Flow%20Setup-v1.6.1710.exe#/dl.7z",
-            "hash": "2e9d8cce4bc10b1e740fc72f8a80e75a1fef07df4cb495a31593c9d3c50dc1e3"
+            "url": "https://dl.wisprflow.com/wispr-flow/win32/x64/Wispr%20Flow%20Setup-v1.6.1959.exe#/dl.7z",
+            "hash": "e2194e1aba6327906357a4d7040303342d55d78f5b3deaaa565b21ff1485f799"
         }
     },
     "pre_install": [
